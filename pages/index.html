@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Multi-Page Site</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pages/free.html">Free</a>
+            <a href="pages/vip.html">VIP</a>
+            <a href="pages/live.html">Live</a>
+            <a href="pages/blog.html">Blog</a>
+            <button onclick="toggleModal()">Login/Register</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Welcome to Landing Page</h1>
+        <p>এটি আপনার হোম পেজ।</p>
+    </main>
+
+    <div id="authModal" class="hidden" style="position:fixed; top:20%; left:50%; transform:translate(-50%, -20%); background:white; padding:20px; border:1px solid #000; color: #000;">
+        <h3>Login / Sign Up</h3>
+        <input type="email" placeholder="Email"><br><br>
+        <input type="password" placeholder="Password"><br><br>
+        <button>Submit</button>
+        <button onclick="toggleModal()">Close</button>
+    </div>
+
+    <footer>
+        <p>© 2026 Your Brand - All Rights Reserved</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
